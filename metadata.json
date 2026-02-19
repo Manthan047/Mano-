@@ -1,0 +1,8 @@
+{
+  "name": "Mano",
+  "description": "An elite knowledge platform for tech, philosophy, and neuroscience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
